@@ -61,6 +61,9 @@ and basic consumer for Elvish.
 - [tap13](https://github.com/mpontillo/tap13/) is a TAP parser that translates
 input TAP into structs that can be used for further information processing.
 
+- [TaskEvidence Lab](https://github.com/guess-guess-who-i-am/task-evidence-lab/releases/tag/v1.6.0) provides `task-evidence-files`, a Go CLI that compares reported CI counts with the root summary of a saved Node-style TAP report without rerunning the tests.
+  It checks count agreement; it does not authenticate the report or validate arbitrary TAP streams.
+
 ## <a id="java"></a> [Java](#java)
 
 > Java is a general-purpose computer programming language that is concurrent,
